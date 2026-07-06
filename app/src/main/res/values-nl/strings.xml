@@ -1,0 +1,65 @@
+<resources>
+    <string name="need_root_permission">Root-toestemming vereist!</string>
+    <string name="initializing">Initialiseren…</string>
+    <string name="installed_incompatible">%s geïnstalleerd\nIncompatibel</string>
+    <string name="installed_possibly_incompatible">%s geïnstalleerd\nMogelijk incompatibel</string>
+    <string name="command_failed">Opdracht mislukt</string>
+
+    <string name="daemon">Daemon</string>
+    <string name="configuration">Configuratie</string>
+
+    <string name="about">Over</string>
+
+    <string name="acc_settings">ACC-instellingen</string>
+    <string name="acc">ACC</string>
+
+    <string name="battery">Batterij</string>
+    <string name="capacity">Capaciteit</string>
+    <string name="temperature">Temperatuur</string>
+    <string name="current">Stroom</string>
+    <string name="voltage">Spanning</string>
+    <string name="power">Vermogen</string>
+
+    <string name="shutdown_below">Uitschakelen onder</string>
+    <string name="cooldown_above">Afkoelen boven</string>
+    <string name="charge_below">Opladen onder</string>
+    <string name="pause_above">Pauzeren boven</string>
+    <string name="read_from_kernel">Lezen uit kernel</string>
+    <string name="pause_as_full">Pauzeren als vol</string>
+    <string name="support_in_voltage">Ondersteuning in spanning</string>
+    <string name="shutdown_above">Uitschakelen boven</string>
+    <string name="cooldown_cycle">Afkoelcyclus</string>
+    <string name="charge_period">Laadperiode</string>
+    <string name="cooldown_period">Afkoelperiode</string>
+    <string name="cooldown_current">Afkoelstroom</string>
+    <string name="custom">Aangepast</string>
+    <string name="max_charging_current">Maximale laadstroom</string>
+    <string name="max_charging_voltage">Maximale laadspanning</string>
+    <string name="charging_switch">Laadschakelaar</string>
+    <string name="idle_mode_first">Eerst inactieve modus</string>
+    <string name="statistics">Statistieken</string>
+    <string name="reset_on_pause">Resetten bij pauze</string>
+    <string name="reset_on_unplug">Resetten bij loskoppelen</string>
+    <string name="miscellaneous">Diversen</string>
+    <string name="strict_current_control">Strikte stroomregeling</string>
+    <string name="properties">Eigenschappen</string>
+    <string name="apply_on_boot">Toepassen bij opstarten</string>
+    <string name="apply_on_plug">Toepassen bij aansluiten</string>
+    <string name="commands">Opdrachten</string>
+    <string name="run_on_pause">Uitvoeren bij pauze</string>
+    <string name="loop">Lus</string>
+    <string name="unit_multipliers">Eenheidsvermenigvuldigers</string>
+    <string name="ampere_factor">Ampere-factor</string>
+    <string name="volt_factor">Volt-factor</string>
+
+    <string name="hint_between">Tussen %d en %d!</string>
+    <string name="hint_capacity_shutdown">Alleen geldig bij ontladen en indien langer dan 15 minuten actief.</string>
+    <string name="hint_cooldown">Periodiek opladen en pauzeren.\nVerminder schade door langdurig hoge temperatuur en spanning.</string>
+    <string name="hint_prevent_shutdown">Ook uitschakelen voorkomen.</string>
+    <string name="hint_period">Seconde(n) tijdens elke cyclus</string>
+    <string name="hint_charge_period">Afkoelen uitgeschakeld indien niet ingesteld.\n50 gesuggereerd indien ingesteld.</string>
+    <string name="hint_cooldown_period">Pauzeer (of beperk indien afkoelstroom is ingesteld) opladen tijdens elke cyclus.\nAfkoelen uitgeschakeld indien niet ingesteld.\n10 gesuggereerd indien ingesteld.\nVerlaag als het laden te langzaam gaat.</string>
+    <string name="hint_cooldown_current">Beperk het opladen in plaats van te pauzeren tijdens de afkoelperiode.</string>
+    <string name="hint_idle_mode">Incompatibel met sommige Samsung- en andere apparaten.</string>
+    <string name="hint_strict_current_control">Gebruik alleen controlebestanden die overeenkomen met \"batt\".\nNodig als de stroomlimiet zowel ingangs- als laadstroom beïnvloedt.</string>
+</resources>
